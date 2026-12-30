@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CaseStudy8</title>
+  </head>
+  <body>
+    <form action="/buildresume" method="post" enctype="multipart/form-data">
+      <table border="1px" cellpadding="10" cellspacing="0">
+        <tr>
+          <th colspan="2">Job Apllication Form</th>
+        </tr>
+        <tr>
+          <td>Full Name</td>
+          <td>
+            <input
+              type="text"
+              name="Full Name"
+              placeholder="Enter Your Fulll Name"
+              required
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>Email</td>
+          <td>
+            <input
+              type="email"
+              name="Email"
+              placeholder="Enter Your Email"
+              required
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>Phone Number</td>
+          <td>
+            <input
+              type="number"
+              placeholder="Enter Your Number"
+              name="Phone Number"
+              required
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>Earliest Start Date :</td>
+          <td><input type="date" required /></td>
+        </tr>
+
+        <tr>
+          <td>Job Category</td>
+          <td>
+            <select name="jobcategory">
+              <option value="">--Select Category--</option>
+              <option value="IT">IT</option>
+              <option value="Marketing">Marketing</option>
+              <option value="Finance">Finance</option>
+              <option value="HR">Human Resources</option>
+              <option value="Sales">Sales</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Employment Type</td>
+          <td>
+            <input type="radio" name="employment" value="Full-time" /> Full-time
+            <input type="radio" name="employment" value="Part-time" /> Part-time
+            <input type="radio" name="employment" value="Contract" /> Contract
+          </td>
+        </tr>
+
+        <tr>
+          <td>Upload Resume</td>
+          <td>
+            <input type="file" name="resume" accept=".pdf,.doc,.docx" />
+          </td>
+        </tr>
+
+        <tr>
+          <td>Upload Portfolio</td>
+          <td>
+            <input type="file" name="portfolio" />
+          </td>
+        </tr>
+
+        <tr>
+          <td>Additional Comments / Cover Letter</td>
+          <td>
+            <textarea
+              name="comments"
+              rows="5"
+              cols="40"
+              placeholder="Write your cover letter or comments here"
+            ></textarea>
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="2" align="center">
+            <input type="submit" value="Submit Application" />
+            <input type="reset" value="Clear Form" />
+          </td>
+        </tr>
+      </table>
+    </form>
+  </body>
+</html>

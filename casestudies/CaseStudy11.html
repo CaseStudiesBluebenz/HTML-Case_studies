@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CaseStudy11</title>
+</head>
+
+<body>
+
+
+    <header>
+        <center>
+            <h1>Music Festival 2026</h1>
+         
+        </center>
+    </header>
+
+    <hr>
+
+    
+    <section>
+        <center>
+            <fieldset>
+
+                <legend style="text-align: center;"><h2>Registration For Event</h2></legend>
+
+                <form action="success.html" method="get">
+
+                
+                    <fieldset>
+                        <legend><h3>User Information</h3></legend>
+
+                        <label for="fullname">Full Name:</label>
+                        <input type="text"
+                               id="fullname"
+                               name="fullname"
+                               placeholder="Enter your full name"
+                               required
+                               minlength="3"
+                               maxlength="50"
+                               pattern="[A-Za-z ]{3,50}"
+                               title="Only letters and spaces allowed">
+                        <br><br>
+
+                        <label for="email">Email Address:</label>
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               placeholder="Enter your email"
+                               required>
+                        <br><br>
+
+                        <label for="genre">Preferred Music Genre:</label>
+                        <input type="text"
+                               id="genre"
+                               name="genre"
+                               list="musicGenres"
+                               placeholder="Select music genre"
+                               required>
+
+                        <datalist id="musicGenres">
+                            <option value="Rock">
+                            <option value="Pop">
+                            <option value="Classical">
+                            <option value="Jazz">
+                            <option value="Hip Hop">
+                            <option value="Electronic">
+                        </datalist>
+
+                    </fieldset>
+
+                    <br>
+
+                    
+                    <fieldset>
+                        <legend><h3>Event Selection</h3></legend>
+
+                        <label for="eventDay">Select Event Day:</label>
+
+                        <select id="eventDay" name="eventDay" required>
+                            <option value="">-- Select Day --</option>
+                            <option value="Friday">Day 1 - Friday</option>
+                            <option value="Saturday">Day 2 - Saturday</option>
+                            <option value="Sunday">Day 3 - Sunday</option>
+                        </select>
+
+                        <br><br>
+
+                        <label>Seat Availability:</label>
+                        <br>
+
+                        <progress value="65" max="100"></progress>
+                        <p>65% Seats Filled</p>
+
+                    </fieldset>
+
+                    <br>
+
+            
+                    <fieldset>
+                        <legend><h3>Artist Selection</h3></legend>
+
+                        <p>Select Your Favorite Artist:</p>
+
+                        <input type="radio"
+                               id="arijit"
+                               name="artist"
+                               value="Arijit Singh"
+                               required>
+                        <label for="arijit">Arijit Singh</label>
+
+                        <br>
+
+                        <input type="radio"
+                               id="shreya"
+                               name="artist"
+                               value="Shreya Ghoshal">
+                        <label for="shreya">Shreya Ghoshal</label>
+
+                        <br>
+
+                        <input type="radio"
+                               id="diljit"
+                               name="artist"
+                               value="Diljit Dosanjh">
+                        <label for="diljit">Diljit Dosanjh</label>
+
+                        <br><br>
+
+                        <h3>Music Sample</h3>
+
+                        <p>Listen to Music:</p>
+
+                        <audio controls preload="none">
+                            <source src="../media/file_example_MP3_700KB.mp3" type="audio/mpeg">
+                            Your browser does not support audio.
+                        </audio>
+
+                        <br><br>
+
+                        <p>Watch Music Festival Video:</p>
+
+                        <video width="320" height="200" controls preload="none">
+                            <source src="../media/file_example_MP4_480_1_5MG.mp4" type="video/mp4">
+                           
+                        </video>
+
+                    </fieldset>
+
+                    <br>
+
+                  
+                    <fieldset>
+                        <legend><h3>Additional Options</h3></legend>
+
+                        <label for="comments">Additional Comments:</label>
+                        <br>
+
+                        <textarea id="comments"
+                                  name="comments"
+                                  rows="4"
+                                  cols="40"
+                                  maxlength="200"
+                                  placeholder="Enter your comments (Optional)"></textarea>
+
+                        <br><br>
+
+                        <label for="excitement">
+                            Rate Your Excitement (1 to 10):
+                        </label>
+
+                        <br>
+
+                        <input type="range"
+                               id="excitement"
+                               name="excitement"
+                               min="1"
+                               max="10"
+                               step="1"
+                               value="5">
+
+                        <br><br>
+
+                        <label>Excitement Meter:</label>
+                        <br>
+
+                        <meter min="1"
+                               max="10"
+                               low="3"
+                               high="7"
+                               optimum="10"
+                               value="5">
+                            5 out of 10
+                        </meter>
+
+                    </fieldset>
+
+                    <br>
+
+                    <!-- Confirmation -->
+                    <fieldset>
+                        <legend><h3>Confirmation</h3></legend>
+
+                        <input type="checkbox"
+                               id="terms"
+                               name="terms"
+                               required>
+
+                        <label for="terms">
+                            I agree to the Terms and Conditions.
+                        </label>
+
+                        <br><br>
+
+                        <input type="submit" value="Register Now">
+
+                        <input type="reset" value="Reset Form">
+
+                    </fieldset>
+
+                </form>
+
+            </fieldset>
+        </center>
+    </section>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <center>
+            <p>&copy; 2026 Music Festival. All Rights Reserved.</p>
+            <p>Contact: musicfestival@example.com</p>
+        </center>
+    </footer>
+
+</body>
+</html>

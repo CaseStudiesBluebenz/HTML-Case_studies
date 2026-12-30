@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Course Enrollment</title>
+
+    
+</head>
+
+<body>
+    <center>
+
+<header>
+    <h1>Online Course Enrollment</h1>
+    <p>Start Learning and Build Your Future</p>
+</header>
+</center>
+
+<hr>
+
+
+<section>
+    <h2>Course Enrollment Form</h2>
+
+    <form id="enrollmentForm" action="/enroll" method="post">
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="fullname">Full Name:</label>
+            <input
+                type="text"
+                id="fullname"
+                name="fullname"
+                placeholder="Enter your full name"
+                minlength="3"
+                maxlength="50"
+                pattern="[A-Za-z ]{3,50}"
+                title="Enter 3 to 50 letters and spaces only"
+                required
+            >
+
+
+            <label for="email">Email:</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="example@gmail.com"
+                required
+            >
+
+            <label for="age">Age:</label>
+            <input
+                type="number"
+                id="age"
+                name="age"
+                min="18"
+                max="65"
+                required
+            >
+
+            <label for="mode">Preferred Learning Mode:</label>
+            <input
+                type="text"
+                id="mode"
+                name="mode"
+                list="learningModes"
+                placeholder="Select or type learning mode"
+                pattern="(online|in-person|hybrid)"
+                title="Choose online, in-person, or hybrid"
+                required
+            >
+
+            <datalist id="learningModes">
+                <option value="online">
+                <option value="in-person">
+                <option value="hybrid">
+            </datalist>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Course Information</legend>
+
+            <label for="course">Select Course:</label>
+            <select id="course" name="course" required>
+                <option value="">-- Select Course --</option>
+                <option value="Java Full Stack">Java Full Stack</option>
+                <option value="Python Development">Python Development</option>
+                <option value="Web Development">Web Development</option>
+                <option value="Data Science">Data Science</option>
+            </select>
+
+            <label for="time">Preferred Time Slot:</label>
+            <input
+                type="time"
+                id="time"
+                name="time"
+                required
+            >
+
+            <label for="duration">Course Duration:</label>
+            <select id="duration" name="duration" required>
+                <option value="">-- Select Duration --</option>
+                <option value="4">4 Weeks</option>
+                <option value="8">8 Weeks</option>
+                <option value="12">12 Weeks</option>
+            </select>
+            <br>
+
+            <h3>Course Preview</h3>
+
+            <video width="100%" controls preload="none">
+                <source src="course-preview.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+
+            <br><br>
+
+            <audio controls preload="none">
+                <source src="course-intro.mp3" type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Course Progress and Cost</legend>
+
+            <label>Available Seats:</label>
+            <progress value="50" max="100"></progress>
+            <p>50% seats filled</p>
+
+            <label for="weeks">How many weeks can you commit?</label>
+            <input type="range"
+                id="weeks"
+                name="weeks"
+                min="1"
+                max="12"
+                step="1"
+                value="4"
+            >
+
+            <output id="weeksOutput" for="weeks">4 weeks</output>
+
+            <label>Current Course Cost:</label>
+            <meter
+                id="costMeter"
+                min="0"
+                max="30000"
+                value="0">
+            </meter>
+
+            <p>
+                Total Cost:
+                ₹<output id="totalCost" for="mode duration weeks">0</output>
+            </p>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Payment Information</legend>
+
+            <label for="card">Credit Card Number:</label>
+            <input
+                type="text"
+                id="card"
+                name="card"
+                placeholder="Enter 16-digit card number"
+                inputmode="numeric"
+                minlength="16"
+                maxlength="16"
+                pattern="[0-9]{16}"
+                title="Enter exactly 16 digits"
+                required
+            >
+
+            <label for="cvc">CVC:</label>
+            <input
+                type="text"
+                id="cvc"
+                name="cvc"
+                placeholder="Enter 3-digit CVC"
+                inputmode="numeric"
+                minlength="3"
+                maxlength="3"
+                pattern="[0-9]{3}"
+                title="Enter exactly 3 digits"
+                required
+            >
+
+            <label for="bank">Select Bank:</label>
+            <input
+                type="text"
+                id="bank"
+                name="bank"
+                list="banks"
+                placeholder="Choose your bank"
+                required
+            >
+
+            <datalist id="banks">
+                <option value="SBI">
+                <option value="HDFC Bank">
+                <option value="ICICI Bank">
+                <option value="Axis Bank">
+                <option value="Bank of Baroda">
+            </datalist>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Confirmation</legend>
+
+            <label>
+                <input
+                    type="checkbox"
+                    id="terms"
+                    name="terms"
+                    required
+                >
+                I agree to the terms and conditions.
+            </label>
+
+            <button type="submit" id="submitBtn" disabled>
+                Submit Enrollment
+            </button>
+
+            <button type="reset">
+                Reset Form
+            </button>
+        </fieldset>
+
+    </form>
+</section>
+<br>
+<center>
+<footer>
+    <p>&copy; 2026 Training Institute. All Rights Reserved.</p>
+</footer>
+</center>
+
+</body>
+</html>

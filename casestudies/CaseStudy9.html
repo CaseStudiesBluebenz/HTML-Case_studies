@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Feedback Form</title>
+</head>
+<body>
+
+    <center>
+        <fieldset>
+            <legend><h2>Customer Feedback Form</h2></legend>
+
+            <form action="submit" method="post">
+
+                <div>
+                    <label for="nametxt">Full Name:</label>
+                    <input type="text"
+                           id="nametxt"
+                           name="fullname"
+                           placeholder="Enter Your Full Name"
+                           required
+                           minlength="3"
+                           maxlength="50"
+                           pattern="[A-Za-z ]+"
+                           title="Name should contain only letters and spaces">
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="emailtxt">Email Address:</label>
+                    <input type="email"
+                           id="emailtxt"
+                           name="email"
+                           placeholder="Enter Your Email"
+                           required>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="ratetxt">Rating (1 to 5):</label>
+                    <input type="number"
+                           id="ratetxt"
+                           name="rating"
+                           min="1"
+                           max="5"
+                           required
+                           placeholder="Enter rating">
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="feedbacktxt">Feedback Comments:</label>
+                    <br>
+                    <textarea id="feedbacktxt"
+                              name="feedback"
+                              rows="5"
+                              cols="40"
+                              maxlength="500"
+                              placeholder="Enter your feedback (Optional)"></textarea>
+                </div>
+
+                <br>
+
+                <div>
+                    <input type="checkbox"
+                           id="checktxt"
+                           name="terms"
+                           required>
+
+                    <label for="checktxt">
+                        I agree to the Terms and Conditions
+                    </label>
+                </div>
+
+                <br>
+
+                <div>
+                    <input type="submit" value="Submit Feedback">
+                </div>
+
+            </form>
+        </fieldset>
+    </center>
+
+</body>
+</html>
